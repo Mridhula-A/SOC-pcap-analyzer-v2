@@ -18,32 +18,6 @@
 </p>
 
 ---
-
-## 📌 Table of Contents
-
-- [🚀 About the Project](#-about-the-project)
-- [💡 Why SOC PCAP Analyzer?](#-why-soc-pcap-analyzer)
-- [✨ Key Features](#-key-features)
-- [🖥️ Desktop Application](#️-desktop-application)
-- [🔬 Network Analysis Modules](#-network-analysis-modules)
-- [🧠 Threat Intelligence Integration](#-threat-intelligence-integration)
-- [🎯 MITRE ATT&CK Mapping](#-mitre-attck-mapping)
-- [🗂️ Digital Evidence Management](#️-digital-evidence-management)
-- [📊 Investigation Reporting](#-investigation-reporting)
-- [🏗️ System Architecture](#️-system-architecture)
-- [⚙️ Technology Stack](#️-technology-stack)
-- [📥 Installation](#-installation)
-- [🔑 API Configuration](#-api-configuration)
-- [▶️ Running the Application](#️-running-the-application)
-- [🧪 Testing](#-testing)
-- [🔐 Security and Privacy](#-security-and-privacy)
-- [🛣️ Future Enhancements](#️-future-enhancements)
-- [🤝 Contributing](#-contributing)
-- [📜 License](#-license)
-- [👩‍💻 Author](#-author)
-
----
-
 ## 🚀 About the Project
 
 **SOC PCAP Analyzer** is an advanced network security analysis and digital investigation toolkit developed to support Security Operations Center (SOC) workflows.
