@@ -18,6 +18,11 @@
 </p>
 
 ---
+## Application Interface
+
+![SOC Tool Screenshot](soc.png)
+
+---
 ## 🚀 About the Project
 
 **SOC PCAP Analyzer** is an advanced network security analysis and digital investigation toolkit developed to support Security Operations Center (SOC) workflows.
